@@ -114,8 +114,8 @@ MIN_SINYAL_SKORU = 70        # 70 üzeri skor sinyal sayılır
 # HİSSE LİSTESİ (Genişletilmiş BIST - Likit ve güvenilir)
 # ============================================================
 HISSELER = [
-    # ---- BANKACILIK ----
-    "AKBNK.IS", "GARAN.IS", "ISCTR.IS", "YKBNK.IS", "HALKB.IS", "VAKBN.IS", "ALBRK.IS", "SKBNK.IS",
+    # ---- BANKACILIK & FİNANS ----
+    "AKBNK.IS", "GARAN.IS", "ISCTR.IS", "YKBNK.IS", "HALKB.IS", "VAKBN.IS", "ALBRK.IS", "SKBNK.IS", "DSTKF.IS",
     # ---- HOLDİNG ----
     "KCHOL.IS", "SAHOL.IS", "DOHOL.IS", "ENJSA.IS", "TKFEN.IS", "AGHOL.IS", "RALYH.IS",
     # ---- ENERJİ & PETROKİMYA ----
@@ -168,10 +168,10 @@ MTF_EMA_LENGTH = 200            # EMA periyodu
 MAX_AYNI_SEKTOR_POZISYON = 1     # Aynı sektörden max pozisyon
 
 SEKTOR_HARITASI = {
-    # BANKACILIK
+    # BANKACILIK & FİNANS
     "GARAN.IS": "Bankacılık", "AKBNK.IS": "Bankacılık", "YKBNK.IS": "Bankacılık", 
     "HALKB.IS": "Bankacılık", "VAKBN.IS": "Bankacılık", "ISCTR.IS": "Bankacılık",
-    "ALBRK.IS": "Bankacılık", "SKBNK.IS": "Bankacılık",
+    "ALBRK.IS": "Bankacılık", "SKBNK.IS": "Bankacılık", "DSTKF.IS": "Finans/Faktoring",
 
     # HOLDİNG
     "KCHOL.IS": "Holding", "SAHOL.IS": "Holding", "DOHOL.IS": "Holding", 
