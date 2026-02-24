@@ -117,7 +117,7 @@ HISSELER = [
     # ---- BANKACILIK ----
     "AKBNK.IS", "GARAN.IS", "ISCTR.IS", "YKBNK.IS", "HALKB.IS", "VAKBN.IS", "ALBRK.IS", "SKBNK.IS",
     # ---- HOLDİNG ----
-    "KCHOL.IS", "SAHOL.IS", "DOHOL.IS", "ENJSA.IS", "TKFEN.IS", "AGHOL.IS",
+    "KCHOL.IS", "SAHOL.IS", "DOHOL.IS", "ENJSA.IS", "TKFEN.IS", "AGHOL.IS", "RALYH.IS",
     # ---- ENERJİ & PETROKİMYA ----
     "TUPRS.IS", "PETKM.IS", "ASTOR.IS", "ALFAS.IS", "CWENE.IS", "GWIND.IS", "ODAS.IS", "ZOREN.IS", "AKSEN.IS",
     # ---- METALÜRJİ & MADENCİLİK ----
@@ -175,7 +175,7 @@ SEKTOR_HARITASI = {
 
     # HOLDİNG
     "KCHOL.IS": "Holding", "SAHOL.IS": "Holding", "DOHOL.IS": "Holding", 
-    "ENJSA.IS": "Holding", "TKFEN.IS": "Holding", "AGHOL.IS": "Holding",
+    "ENJSA.IS": "Holding", "TKFEN.IS": "Holding", "AGHOL.IS": "Holding", "RALYH.IS": "Holding",
 
     # ENERJİ & PETROKİMYA
     "TUPRS.IS": "Enerji", "PETKM.IS": "Enerji", "ASTOR.IS": "Enerji", 
