@@ -111,39 +111,35 @@ MIN_HACIM_TL = 10_000_000    # Günlük min 10M TL hacim filtresi
 MIN_SINYAL_SKORU = 70        # 70 üzeri skor sinyal sayılır
 
 # ============================================================
-# HİSSE LİSTESİ (BIST30 — Likit ve güvenilir)
+# HİSSE LİSTESİ (Genişletilmiş BIST - Likit ve güvenilir)
 # ============================================================
 HISSELER = [
-    "THYAO.IS",   # Türk Hava Yolları
-    "GARAN.IS",   # Garanti BBVA
-    "ASELS.IS",   # Aselsan
-    "EREGL.IS",   # Ereğli Demir Çelik
-    "KCHOL.IS",   # Koç Holding
-    "SAHOL.IS",   # Sabancı Holding
-    "SISE.IS",    # Şişe Cam
-    "BIMAS.IS",   # BİM
-    "AKBNK.IS",   # Akbank
-    "TCELL.IS",   # Turkcell
-    "TUPRS.IS",   # Tüpraş
-    "FROTO.IS",   # Ford Otosan
-    "TOASO.IS",   # Tofaş
-    "PGSUS.IS",   # Pegasus
-    "EKGYO.IS",   # Emlak Konut GYO
-    "YKBNK.IS",   # Yapı Kredi
-    "HALKB.IS",   # Halkbank
-    "VAKBN.IS",   # VakıfBank
-    "PETKM.IS",   # Petkim
-    "KOZAL.IS",   # Koza Altın
-    "ARCLK.IS",   # Arçelik
-    "VESTL.IS",   # Vestel
-    "MGROS.IS",   # Migros
-    "SOKM.IS",    # Şok Market
-    "ULKER.IS",   # Ülker
-    "TAVHL.IS",   # TAV Havalimanları
-    "MAVI.IS",    # Mavi Giyim
-    "LOGO.IS",    # Logo Yazılım
-    "NETAS.IS",   # Netaş
-    "DOAS.IS",    # Doğuş Otomotiv
+    # ---- BANKACILIK ----
+    "AKBNK.IS", "GARAN.IS", "ISCTR.IS", "YKBNK.IS", "HALKB.IS", "VAKBN.IS", "ALBRK.IS", "SKBNK.IS",
+    # ---- HOLDİNG ----
+    "KCHOL.IS", "SAHOL.IS", "DOHOL.IS", "ENJSA.IS", "TKFEN.IS", "AGHOL.IS",
+    # ---- ENERJİ & PETROKİMYA ----
+    "TUPRS.IS", "PETKM.IS", "ASTOR.IS", "ALFAS.IS", "CWENE.IS", "GWIND.IS", "ODAS.IS", "ZOREN.IS", "AKSEN.IS",
+    # ---- METALÜRJİ & MADENCİLİK ----
+    "EREGL.IS", "KRDMD.IS", "KOZAA.IS", "KOZAL.IS", "IPEKE.IS",
+    # ---- OTOMOTİV & YAN SANAYİ ----
+    "FROTO.IS", "TOASO.IS", "DOAS.IS", "TTRAK.IS", "ASUZU.IS",
+    # ---- TEKNOLOJİ & SAVUNMA & BİLİŞİM ----
+    "ASELS.IS", "LOGO.IS", "MIATK.IS", "KONTK.IS", "HTMAC.IS",
+    # ---- HAVACILIK & ULAŞTIRMA ----
+    "THYAO.IS", "PGSUS.IS", "TAVHL.IS",
+    # ---- PERAKENDE & GIDA & İÇECEK ----
+    "BIMAS.IS", "MGROS.IS", "SOKM.IS", "ULKER.IS", "CCOLA.IS", "AEFES.IS",
+    # ---- TELEKOM ----
+    "TCELL.IS", "TTKOM.IS",
+    # ---- GAYRİMENKUL & GYO ----
+    "EKGYO.IS", "ISGYO.IS", "TRGYO.IS",
+    # ---- CAM, ÇİMENTO & YAPI ----
+    "SISE.IS", "AKCNS.IS", "CIMSA.IS",
+    # ---- ELEKTRONİK & DAYANIKLI TÜKETİM ----
+    "ARCLK.IS", "VESTL.IS",
+    # ---- DİĞER (Tekstil, İlaç, Giyim vs.) ----
+    "MAVI.IS", "HEKTS.IS", "SASA.IS"
 ]
 
 # ============================================================
@@ -173,61 +169,50 @@ MAX_AYNI_SEKTOR_POZISYON = 1     # Aynı sektörden max pozisyon
 
 SEKTOR_HARITASI = {
     # BANKACILIK
-    "GARAN.IS": "Bankacılık",
-    "AKBNK.IS": "Bankacılık",
-    "YKBNK.IS": "Bankacılık",
-    "HALKB.IS": "Bankacılık",
-    "VAKBN.IS": "Bankacılık",
-    "ISCTR.IS": "Bankacılık",
+    "GARAN.IS": "Bankacılık", "AKBNK.IS": "Bankacılık", "YKBNK.IS": "Bankacılık", 
+    "HALKB.IS": "Bankacılık", "VAKBN.IS": "Bankacılık", "ISCTR.IS": "Bankacılık",
+    "ALBRK.IS": "Bankacılık", "SKBNK.IS": "Bankacılık",
 
     # HOLDİNG
-    "KCHOL.IS": "Holding",
-    "SAHOL.IS": "Holding",
+    "KCHOL.IS": "Holding", "SAHOL.IS": "Holding", "DOHOL.IS": "Holding", 
+    "ENJSA.IS": "Holding", "TKFEN.IS": "Holding", "AGHOL.IS": "Holding",
 
     # ENERJİ & PETROKİMYA
-    "TUPRS.IS": "Enerji",
-    "PETKM.IS": "Enerji",
+    "TUPRS.IS": "Enerji", "PETKM.IS": "Enerji", "ASTOR.IS": "Enerji", 
+    "ALFAS.IS": "Enerji", "CWENE.IS": "Enerji", "GWIND.IS": "Enerji", 
+    "ODAS.IS": "Enerji", "ZOREN.IS": "Enerji", "AKSEN.IS": "Enerji", "SASA.IS": "Enerji",
 
     # METALÜRJİ
-    "EREGL.IS": "Metalürji",
-    "KOZAL.IS": "Metalürji",
+    "EREGL.IS": "Metalürji", "KRDMD.IS": "Metalürji", 
+    "KOZAL.IS": "Metalürji", "KOZAA.IS": "Metalürji", "IPEKE.IS": "Metalürji",
 
     # OTOMOTİV
-    "FROTO.IS": "Otomotiv",
-    "TOASO.IS": "Otomotiv",
-    "DOAS.IS":  "Otomotiv",
+    "FROTO.IS": "Otomotiv", "TOASO.IS": "Otomotiv", "DOAS.IS": "Otomotiv", 
+    "TTRAK.IS": "Otomotiv", "ASUZU.IS": "Otomotiv",
 
     # TEKNOLOJİ & SAVUNMA
-    "ASELS.IS": "Teknoloji",
-    "LOGO.IS":  "Teknoloji",
-    "NETAS.IS": "Teknoloji",
+    "ASELS.IS": "Teknoloji", "LOGO.IS": "Teknoloji", "MIATK.IS": "Teknoloji", 
+    "KONTK.IS": "Teknoloji", "HTMAC.IS": "Teknoloji",
 
     # HAVACILIK & ULAŞTIRMA
-    "THYAO.IS": "Havacılık",
-    "PGSUS.IS": "Havacılık",
+    "THYAO.IS": "Havacılık", "PGSUS.IS": "Havacılık", "TAVHL.IS": "Havacılık",
 
-    # PERAKENDE & TÜKETİM
-    "BIMAS.IS": "Perakende",
-    "MGROS.IS": "Perakende",
-    "SOKM.IS":  "Perakende",
-    "ULKER.IS": "Perakende",
-    "MAVI.IS":  "Perakende",
+    # PERAKENDE & GIDA & İÇECEK
+    "BIMAS.IS": "Perakende", "MGROS.IS": "Perakende", "SOKM.IS": "Perakende", 
+    "ULKER.IS": "Perakende", "MAVI.IS": "Perakende", "CCOLA.IS": "Perakende", "AEFES.IS": "Perakende",
 
     # TELEKOM
-    "TCELL.IS": "Telekom",
+    "TCELL.IS": "Telekom", "TTKOM.IS": "Telekom",
 
-    # GAYRİMENKUL
-    "EKGYO.IS": "Gayrimenkul",
-
-    # CAM & YAPI
-    "SISE.IS":  "Cam & Yapı",
-
-    # HAVALIMANCILIK
-    "TAVHL.IS": "Havalimanı",
+    # GAYRİMENKUL & YAPI
+    "EKGYO.IS": "Gayrimenkul", "ISGYO.IS": "Gayrimenkul", "TRGYO.IS": "Gayrimenkul",
+    "SISE.IS": "Cam & Yapı", "AKCNS.IS": "Cam & Yapı", "CIMSA.IS": "Cam & Yapı",
 
     # ELEKTRONİK
-    "ARCLK.IS": "Elektronik",
-    "VESTL.IS": "Elektronik",
+    "ARCLK.IS": "Elektronik", "VESTL.IS": "Elektronik",
+
+    # DİĞER
+    "HEKTS.IS": "Tarım/İlaç",
 }
 
 # ============================================================
