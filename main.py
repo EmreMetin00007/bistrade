@@ -726,7 +726,7 @@ def otonom_mod_baslat():
     if os.path.exists(env_path):
         with open(env_path, "r", encoding="utf-8") as f:
             content = f.read()
-            if "HB_TC_KIMLIK=" in content and "HB_SIFRE=" in content:
+            if ("HB_TC_KIMLIK=" in content and "HB_SIFRE=" in content) or "HB_JSESSIONID=" in content:
                 has_credentials = True
                 
     if not has_credentials:

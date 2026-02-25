@@ -497,11 +497,16 @@ def main():
     print("=" * 60)
     print()
 
-    # 1) Kimlik bilgilerini al
-    tc, sifre = get_credentials()
-
-    # 2) Otomatik giriş yap, JSESSIONID al
-    session_id = auto_login(tc, sifre)
+    # 1) Önce .env içinde hazır JSESSIONID var mı diye bak
+    env = load_env()
+    session_id = env.get("HB_JSESSIONID", "").strip()
+    
+    if session_id:
+        log("✅ .env dosyasında manuel JSESSIONID bulundu, otomatik tarayıcı girişi atlanıyor.")
+    else:
+        # 2) Kimlik bilgilerini al ve Selenium ile otomatik giriş yap
+        tc, sifre = get_credentials()
+        session_id = auto_login(tc, sifre)
 
     if not session_id:
         log("❌ JSESSIONID alınamadı! Giriş başarısız.")
