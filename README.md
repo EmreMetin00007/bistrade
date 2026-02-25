@@ -115,7 +115,7 @@ python main.py
 - Gerçek para ile işlem yapmadan önce **backtest** sonuçlarını inceleyin
 - Stop-loss kullanmadan işlem yapmayın
 - Piyasa koşullarına göre parametreleri ayarlayın
-- Seans saatleri dışında tarama yapmaz (10:00-17:30, hafta içi)
+- Seans saatleri dışında tarama yapmaz (09:55-18:10, hafta içi)
 
 ## 📝 Loglar
 

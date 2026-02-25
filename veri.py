@@ -87,6 +87,12 @@ def veri_cek(hisse: str, period: str = "5d", interval: str = "15m") -> Optional[
             if len(df) < 20:
                 bilgi_logla(f"[UYARI] {hisse} verisi yetersiz: {len(df)} satır")
                 return None
+                
+            # UTC olan zaman dilimini Türkiye saatine (Europe/Istanbul) çevir
+            if df.index.tz is not None:
+                df.index = df.index.tz_convert('Europe/Istanbul')
+            else:
+                df.index = df.index.tz_localize('UTC').tz_convert('Europe/Istanbul')
 
             # --- FALLBACK: CANLI WS VERİSİ İLE GÜNCELLEME ---
             canli_fiyat = _ws_fiyat_bul(hisse)
