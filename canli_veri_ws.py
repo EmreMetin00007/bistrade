@@ -168,13 +168,13 @@ def auto_login(tc_kimlik, sifre):
         options.add_argument("--window-size=1280,800")
         
         try:
-            driver = uc.Chrome(options=options, version_main=None)
+            driver = uc.Chrome(options=options, version_main=None, browser_executable_path="/usr/bin/chromium-browser")
         except Exception as e:
             log(f"   ⚠️ Headless başarısız, görünür modda deneniyor... ({e})")
             options = uc.ChromeOptions()
             options.add_argument("--no-sandbox")
             options.add_argument("--window-size=1280,800")
-            driver = uc.Chrome(options=options, version_main=None)
+            driver = uc.Chrome(options=options, version_main=None, browser_executable_path="/usr/bin/chromium-browser")
     elif HAS_SELENIUM:
         log("   Standart Selenium ChromeDriver kullanılıyor")
         options = Options()
