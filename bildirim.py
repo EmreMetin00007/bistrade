@@ -6,8 +6,10 @@ Terminal (colorama) ve Telegram bildirimleri.
 
 import asyncio
 from datetime import datetime
-from config import TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, KAR_HEDEFI, STOP_LOSS
+from config import TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, KADEMELI_KAR_ALMA, STOP_LOSS
 from logger import hata_logla, bilgi_logla
+
+KAR_HEDEFI = KADEMELI_KAR_ALMA[-1] if isinstance(KADEMELI_KAR_ALMA, list) else 0.04
 
 try:
     from colorama import init, Fore, Style
